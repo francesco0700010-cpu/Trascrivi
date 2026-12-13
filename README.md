@@ -1,2 +1,30 @@
 # Trascrivi
-Trascrizione locale di lezioni, riunioni e audio su Mac.
+
+**Da audio o video a testo, sul tuo Mac.** Trascrivi prende una registrazione di una lezione, una riunione o un progetto e la esporta in TXT o PDF. È gratis e open source.
+
+L’ho creata per le lezioni universitarie e i miei progetti personali. Una funzione di **Atria**, l’app che sto sviluppando, si basa sullo stesso codice. Mi sembrava utile condividere Trascrivi gratis come app separata. Continuerò ad aggiornarla e ho in programma anche una versione Windows, senza una data annunciata.
+
+## Scarica
+
+Scegli lo ZIP nella pagina [Releases](https://github.com/francesco0700010-cpu/Trascrivi/releases):
+
+- **Autonoma**: la scelta più semplice. Estrai lo ZIP e apri Trascrivi. Non serve Homebrew.
+- **Con Homebrew**: uno ZIP più leggero, pensato per chi ha già Homebrew o vuole gestire le dipendenze separatamente. Apri **1 - LEGGIMI PRIMA** e segui la guida inclusa.
+
+Entrambe sono per Mac con chip Apple. Controlla la versione minima di macOS indicata accanto al download. I modelli non sono inclusi.
+
+## Prima trascrizione
+
+Aggiungi un MP3 o un MP4, scegli la lingua parlata e premi **Avvia coda**. Per iniziare senza scaricare un modello, scegli **Sistema** (Apple Speech). Per il riconoscimento locale con Cohere, prova **Leggero**: i pesi si scaricano dall’app o si aggiungono dalle Impostazioni. Durante la trascrizione non viene inviato audio a servizi esterni.
+
+## Bug e idee
+
+Se qualcosa si inceppa, apri una **Issue**: indica la versione di macOS, lo ZIP che hai usato e cosa è successo. Idee e suggerimenti sono bene accetti. Evita di condividere registrazioni o trascrizioni private.
+
+
+
+---
+
+Per installazione passo passo, modelli supportati e comandi CLI, parti dalla guida dentro lo ZIP. I risultati del collaudo sono nel documento tecnico.
+
+[Modelli](docs/MODELLI.md) · [Collaudo](docs/COLLAUDO.md) · [Build e CLI](docs/BUILD.md) · [Licenza](LICENSE)

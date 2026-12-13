@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>it.trascrivilezioni.registratore</string>
+<key>CFBundleName</key><string>Trascrivi</string>
+<key>NSMicrophoneUsageDescription</key><string>Registra dal microfono solo quando premi Registra; la traccia resta sul Mac.</string>
+</dict></plist>
