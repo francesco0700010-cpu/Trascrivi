@@ -2,6 +2,15 @@
 
 **Da audio o video a testo, sul tuo Mac.** Trascrivi prende una registrazione di una lezione, una riunione o un progetto e la esporta in TXT o PDF. È gratis e open source.
 
+## Cosa puoi fare
+
+- **Trascrivere audio e video con Apple Speech** direttamente sul Mac, senza scaricare un modello di terze parti.
+- **Scegliere un modello IA locale compatibile**: Cohere Transcribe 2 Nano per la rapidità o Cohere Transcribe 2 per privilegiare la qualità. Puoi usare i tuoi pesi compatibili. [Modelli e lingue supportati](docs/MODELLI.md).
+- **Trascrivere più file in coda** nella lingua originale ed esportare automaticamente in TXT, PDF o entrambi, nella cartella che scegli.
+- **Usarla con qualsiasi agente che abbia accesso al terminale del Mac**, senza aprire l’app. [Comandi per agenti e automazioni](docs/BUILD.md#terminale-e-agenti).
+
+**Le registrazioni e le trascrizioni non vengono inviate a nessuna azienda né a server esterni:** l’elaborazione avviene sul Mac e non richiede chiavi API. Una connessione può servire per scaricare i modelli o le risorse linguistiche, non per inviare i tuoi file.
+
 L’ho creata per le lezioni universitarie e i miei progetti personali. Una funzione di **Atria**, l’app che sto sviluppando, si basa sullo stesso codice. Mi sembrava utile condividere Trascrivi gratis come app separata. Continuerò ad aggiornarla e ho in programma anche una versione Windows, senza una data annunciata.
 
 ## Scarica
