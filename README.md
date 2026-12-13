@@ -1,5 +1,7 @@
 # Trascrivi · Trascrizione locale con IA per Mac
 
+![ Trascrivi al primo avvio: scelta tra italiano e inglese](https://github.com/user-attachments/assets/2e38dedb-6890-482d-82cf-03bcf626a512)
+
 **Italiano** · [English](README_EN.md)
 
 **Da audio o video a testo, sul tuo Mac.** Trascrivi prende una registrazione di una lezione, una riunione o un progetto e la esporta in TXT o PDF. È gratis e open source.
