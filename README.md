@@ -1,5 +1,7 @@
 # Trascrivi
 
+**Italiano** · [English](README_EN.md)
+
 **Da audio o video a testo, sul tuo Mac.** Trascrivi prende una registrazione di una lezione, una riunione o un progetto e la esporta in TXT o PDF. È gratis e open source.
 
 ## Cosa puoi fare
@@ -21,6 +23,8 @@ Scegli lo ZIP nella pagina [Releases](https://github.com/francesco0700010-cpu/Tr
 - **Con Homebrew**: uno ZIP più leggero, pensato per chi ha già Homebrew o vuole gestire le dipendenze separatamente. Apri **1 - LEGGIMI PRIMA** e segui la guida inclusa.
 
 Entrambe sono per Mac con chip Apple. Controlla la versione minima di macOS indicata accanto al download. I modelli non sono inclusi.
+
+**Primo avvio:** le build non sono notarizzate. Se macOS dice che non può verificare lo sviluppatore, dopo il primo tentativo vai in **Impostazioni di Sistema → Privacy e sicurezza → Apri comunque** e conferma solo se hai scaricato lo ZIP da questo repository. Se macOS segnala malware o dice che l’app è danneggiata, non aggirare l’avviso: riscarica lo ZIP da Releases e controlla che il suo SHA-256 corrisponda a quello pubblicato. [Guida Apple](https://support.apple.com/it-it/102445).
 
 ## Prima trascrizione
 
