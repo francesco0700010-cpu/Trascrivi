@@ -1,4 +1,4 @@
-# Trascrivi
+# Trascrivi · Local AI Transcription for Mac
 
 [Italiano](README.md) · **English**
 
