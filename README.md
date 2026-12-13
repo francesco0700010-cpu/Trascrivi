@@ -1,4 +1,4 @@
-# Trascrivi
+# Trascrivi · Trascrizione locale con IA per Mac
 
 **Italiano** · [English](README_EN.md)
 
