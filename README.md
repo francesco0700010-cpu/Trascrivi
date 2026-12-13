@@ -17,6 +17,10 @@ Entrambe sono per Mac con chip Apple. Controlla la versione minima di macOS indi
 
 Aggiungi un MP3 o un MP4, scegli la lingua parlata e premi **Avvia coda**. Per iniziare senza scaricare un modello, scegli **Sistema** (Apple Speech). Per il riconoscimento locale con Cohere, prova **Leggero**: i pesi si scaricano dall’app o si aggiungono dalle Impostazioni. Durante la trascrizione non viene inviato audio a servizi esterni.
 
+## Usa Trascrivi con un agente
+
+Un agente con accesso al terminale del Mac, per esempio Codex, può avviare Trascrivi senza aprire l’app: gli indichi i file audio o video e la cartella in cui salvare i TXT o i PDF. [Vedi il comando per entrambe le versioni](docs/BUILD.md#terminale-e-agenti).
+
 ## Bug e idee
 
 Se qualcosa si inceppa, apri una **Issue**: indica la versione di macOS, lo ZIP che hai usato e cosa è successo. Idee e suggerimenti sono bene accetti. Evita di condividere registrazioni o trascrizioni private.
