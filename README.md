@@ -6,7 +6,9 @@
 
 **[Scarica Trascrivi per Mac](https://github.com/francesco0700010-cpu/Trascrivi/releases/latest)** · Apple Silicon · Edizioni con e senza Homebrew
 
-![ Trascrivi al primo avvio: scelta tra italiano e inglese](https://github.com/user-attachments/assets/2e38dedb-6890-482d-82cf-03bcf626a512)
+![Trascrivi con due audio dimostrativi completati e la barra di avanzamento](assets/readme-queue.jpg)
+
+*Due audio di prova trascritti sul Mac con Cohere Transcribe 2 Nano, senza caricarli online.*
 
 ## Cosa puoi fare
 
@@ -18,6 +20,12 @@
 **Le registrazioni e le trascrizioni non vengono inviate a nessuna azienda né a server esterni:** l’elaborazione avviene sul Mac e non richiede chiavi API. Una connessione può servire per scaricare i modelli o le risorse linguistiche, non per inviare i tuoi file.
 
 L’ho creata per le lezioni universitarie e i miei progetti personali. Una funzione di **Atria**, l’app che sto sviluppando, si basa sullo stesso codice. Mi sembrava utile condividere Trascrivi gratis come app separata. Continuerò ad aggiornarla e ho in programma anche una versione Windows, senza una data annunciata.
+
+## Un esempio di esportazione
+
+![Esempio sul riconoscimento di una formula e il PDF esportato da Trascrivi](assets/readme-export.jpg)
+
+*Risultato non ritoccato di un audio dimostrativo di Analisi. Puoi esportare in TXT e PDF.*
 
 ## Scarica
 

@@ -6,7 +6,9 @@
 
 **[Download Trascrivi for Mac](https://github.com/francesco0700010-cpu/Trascrivi/releases/latest)** · Apple silicon · With or without Homebrew
 
-![ Trascrivi at first launch: choose Italian or English](https://github.com/user-attachments/assets/2e38dedb-6890-482d-82cf-03bcf626a512)
+![Trascrivi with two completed demo recordings and the progress bar](assets/readme-queue.jpg)
+
+*Two demo recordings transcribed on a Mac with Cohere Transcribe 2 Nano, without uploading the audio.*
 
 ## What you can do
 
@@ -18,6 +20,12 @@
 **Trascrivi does not send recordings or transcripts to any company or external server.** Processing stays on your Mac and requires no API keys. Internet access may be needed to download model weights or macOS language resources.
 
 I built Trascrivi for my university lectures and personal projects. The transcription feature in **Atria**, the app I’m developing, shares the same code. I thought it would be useful to release Trascrivi on its own for free. I plan to keep improving it and release a Windows version in the future, but there’s no release date yet.
+
+## An export example
+
+![Example of a spoken formula and its PDF export from Trascrivi](assets/readme-export.jpg)
+
+*Unedited output from a short Italian calculus demo. You can export to TXT and PDF.*
 
 ## Download
 
