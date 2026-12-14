@@ -1,10 +1,12 @@
 # Trascrivi · Local AI Transcription for Mac
 
-![ Trascrivi at first launch: choose Italian or English](https://github.com/user-attachments/assets/2e38dedb-6890-482d-82cf-03bcf626a512)
-
 [Italiano](README.md) · **English**
 
 **Turn audio and video into text, right on your Mac.** Trascrivi is a free, open-source app for transcribing lectures, meetings, interviews and voice notes.
+
+**[Download Trascrivi for Mac](https://github.com/francesco0700010-cpu/Trascrivi/releases/latest)** · Apple silicon · With or without Homebrew
+
+![ Trascrivi at first launch: choose Italian or English](https://github.com/user-attachments/assets/2e38dedb-6890-482d-82cf-03bcf626a512)
 
 ## What you can do
 
